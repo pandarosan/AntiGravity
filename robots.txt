@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /replace.py
+Disallow: /taroterapeutico/Docs/
+Disallow: /taroterapeutico/Cartas.txt
+
+Sitemap: https://rosangelacorrea.com.br/sitemap.xml

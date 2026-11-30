@@ -2201,6 +2201,11 @@ section {
     }
 }
 
+/* Correção pontual do texto da faixa "Psicoterapia! Será que preciso?! Para que?" no Modo Escuro */
+[data-theme="dark"] .quote-strip p {
+    color: #1C2D37 !important;
+}
+
 
 /* CORRECAO DO JOGO HORIZONTAL NO CELULAR
    Apenas no html (nao no body) para nao quebrar a rolagem inercial do iOS */
